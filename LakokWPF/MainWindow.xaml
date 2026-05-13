@@ -1,0 +1,22 @@
+﻿<Window x:Class="LakokWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LakokWPF"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <DataGrid d:ItemsSource="{d:SampleData ItemCount=5}" Margin="0,0,194,0" x:Name="Tablazat"/>
+        <Label Content="Név:" HorizontalAlignment="Left" Margin="611,10,0,0" VerticalAlignment="Top"/>
+        <TextBox HorizontalAlignment="Left" Margin="611,41,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" x:Name="Nev_Input"/>
+        <Label Content="Cím:" HorizontalAlignment="Left" Margin="611,64,0,0" VerticalAlignment="Top"/>
+        <TextBox HorizontalAlignment="Left" Margin="611,95,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" x:Name="Cim_Input"/>
+        <Label Content="Lakók száma:" HorizontalAlignment="Left" Margin="611,119,0,0" VerticalAlignment="Top"/>
+        <TextBox HorizontalAlignment="Left" Margin="611,150,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" x:Name="Lakok_Szam_Input"/>
+        <Label Content="Alapterület:" HorizontalAlignment="Left" Margin="611,177,0,0" VerticalAlignment="Top"/>
+        <TextBox HorizontalAlignment="Left" Margin="611,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Width="120" x:Name="Alapterulet_Input"/>
+        <Button Content="Bevitel" HorizontalAlignment="Left" Margin="651,249,0,0" VerticalAlignment="Top" Click="Bevitel"/>
+        <Button Content="Kiegyenlítés" HorizontalAlignment="Left" Margin="637,285,0,0" VerticalAlignment="Top" Click="Kiegyenlites"/>
+    </Grid>
+</Window>
